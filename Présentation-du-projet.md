@@ -25,6 +25,10 @@ L’application s’adresse aussi bien aux passionnés de cuisine qu’aux utili
 
 * Consultation : l’utilisateur peut visualiser ses recettes enregistrées.
 
+* Mode lecture d'une recette avec déroulement étape par étape avec une navigation manuelle ou par des commandes vocales.
+
+* Ajout de minuteur préétabli par étape
+
 * Modification et suppression : chaque recette peut être modifiée ou supprimée facilement depuis l’interface.
 
 * Interface moderne avec Jetpack Compose : l’application est développée avec les technologies modernes d’Android (Jetpack Compose, Material Design) pour offrir une expérience fluide et agréable.
