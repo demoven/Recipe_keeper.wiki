@@ -21,6 +21,7 @@ Pour le moment, un seul changement de conception a été réalisé au niveau de 
 * Création d'une base de données (Firestore ou real-time database)
 * Page de création de recette : Ajouter les chronomètres pour les étapes; Ajouter la possibilité de faire du drag and drop pour déplacer l'ordre des ingrédients ou étapes; Ajouter des titres dans les sections des ingrédients et étapes; Enregistrement des données dans la base et ajouter un bouton de sauvegarde
 * Page d'accueil - Récupérer et afficher les dossiers et recettes de l'utilisateur et ajouter des paramètres pour modifier les dossiers
+* Ajouter un dossier
 * Créer un screen de lecture d'une recette avec des boutons de paramètres pour modifier une recette
 * Créer les screens pour le mode de lecture d'une recette
 * Intégration du micro pour les commandes vocales
