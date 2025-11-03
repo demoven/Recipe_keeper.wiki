@@ -13,6 +13,9 @@ La présentation de la version alpha est programmée au **mardi 4 novembre 2025*
 * Page de création de recette (UI seulement) - Champs titre, description; Sections ingrédients et étapes avec des champs qui peuvent être ajoutés dynamiquement
 * Page de paramètres de compte (UI seulement)
 
+## Changements de conception
+
+Pour le moment, un seul changement de conception a été réalisé au niveau de la création d'une recette. Au départ, pour les ingrédients, nous voulions séparer les quantités, les unités et le nom pour faciliter l'enregistrement des données. Finalement, cette option n'était pas simple d'utilisation pour les utilisateurs lors du remplissage des textfields.
 ## Fonctionnalités restantes
 
 * Création d'une base de données (Firestore ou real-time database)
