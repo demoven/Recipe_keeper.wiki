@@ -15,3 +15,5 @@
 * Commande Vocale (en cours)
 
 ## Changements de conception
+Calcul de proportionnalité des ingrédients abandonnés
+Les images de recettes personalisé par l'utilisateur seront peut être abandonné
