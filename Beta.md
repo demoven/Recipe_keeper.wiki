@@ -10,7 +10,8 @@
 * Redesign de la page paramètres
 * Bloquer Rotation
 
-## à faire
+## Fonctionnalités restantes
 * Fonction pour supprimer un compte
 * Commande Vocale (en cours)
 
+## Changements de conception
