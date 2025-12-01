@@ -14,6 +14,8 @@
 
 ## Fonctionnalités restantes
 * Choix de photos pour les recettes 
+* Déplacer une recette
+* Déplacer un dossier
 
 ## Changements de conception
 Calcul de proportionnalité des ingrédients abandonnés
