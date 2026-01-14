@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki du projet Recipe Keeper
 
-## [Link](https://youtu.be/PbkhyFYV0IQ)
+## [App trailer on YouTube](https://youtu.be/PbkhyFYV0IQ)
 ## Membres du groupe 
 * Théo FERNANDO
 * Flavien BARON
