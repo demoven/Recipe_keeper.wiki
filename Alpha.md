@@ -1,30 +1,37 @@
-La version alpha de l'application a pour but de présenter une première version de l'application comportant des fonctionnalités de base comme la navigation.
+# Alpha Version
 
-La présentation de la version alpha est programmée au **mardi 4 novembre 2025**.
+The goal of the alpha version is to present an initial version of the application featuring basic functionalities such as navigation.
 
-## Fonctionnalités implémentées 
+The alpha version presentation is scheduled for **Tuesday, November 4, 2025**.
 
-* Navigation au sein des principaux screens de l'application
-* Authentification des utilisateurs grâce à Firebase Authentication
-* Vérification de l'état de connexion d'un utilisateur pour une redirection correcte vers le screen correspondant (login ou accueil)
-* Changement du logo de l'application
-* Changement du thème de l'application
-* Page d'accueil (UI seulement) - Navigation dans les dossiers recettes)
-* Page de création de recette (UI seulement) - Champs titre, description; Sections ingrédients et étapes avec des champs qui peuvent être ajoutés dynamiquement
-* Page de paramètres de compte (UI seulement)
+## Implemented Features
 
-## Changements de conception
+* Navigation between the application's main screens.
+* User authentication using Firebase Authentication.
+* User connection state verification for correct redirection to the corresponding screen (login or home).
+* Application logo update.
+* Application theme update.
+* Home page (UI only) - Navigation within recipe folders.
+* Recipe creation page (UI only) - Title and description fields; Ingredients and steps sections with dynamically addable fields.
+* Account settings page (UI only).
 
-Pour le moment, un seul changement de conception a été réalisé au niveau de la création d'une recette. Au départ, pour les ingrédients, nous voulions séparer les quantités, les unités et le nom pour faciliter l'enregistrement des données. Finalement, cette option n'était pas simple d'utilisation pour les utilisateurs lors du remplissage des textfields.
-## Fonctionnalités restantes
+## Design Changes
 
-* Création d'une base de données (Firestore ou real-time database)
-* Page de création de recette : Ajouter les chronomètres pour les étapes; Ajouter la possibilité de faire du drag and drop pour déplacer l'ordre des ingrédients ou étapes; Ajouter des titres dans les sections des ingrédients et étapes; Enregistrement des données dans la base et ajouter un bouton de sauvegarde
-* Page d'accueil - Récupérer et afficher les dossiers et recettes de l'utilisateur et ajouter des paramètres pour modifier les dossiers
-* Ajouter un dossier
-* Créer un screen de lecture d'une recette avec des boutons de paramètres pour modifier une recette
-* Créer les screens pour le mode de lecture d'une recette
-* Intégration du micro pour les commandes vocales
-* AJouter l'intégration de l'appareil photo pour les images de recette et de dossier
-* Page de connexion - Mot de passe oublié
-* Page de paramètres de compte
+Currently, only one design change has been made regarding recipe creation. Initially, for ingredients, we wanted to separate quantities, units, and names to facilitate data recording. Ultimately, this option proved to be not user-friendly when filling out the text fields.
+
+## Remaining Features
+
+* Database creation (Firestore or Realtime Database).
+* Recipe creation page:
+    * Add timers for steps.
+    * Add drag-and-drop capability to reorder ingredients or steps.
+    * Add titles to ingredient and step sections.
+    * Data saving to the database and addition of a save button.
+* Home page - Retrieve and display user folders and recipes, and add settings to modify folders.
+* Add a folder.
+* Create a recipe viewing screen with settings buttons to modify a recipe.
+* Create screens for the recipe cooking mode.
+* Microphone integration for voice commands.
+* Camera integration for recipe and folder images.
+* Login page - Forgot password.
+* Account settings page (functional implementation).
